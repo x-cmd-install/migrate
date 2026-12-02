@@ -26,7 +26,7 @@ Total: **19,723** lines of code across **335** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.3 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,127 · **Forks**: 1,759 · **Open issues**: 696 · **Contributors**: 245
+- **Stars**: 19,139 · **Forks**: 1,762 · **Open issues**: 696 · **Contributors**: 245
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 295 · **Open PRs**: 187 · **Closed issues**: 380 · **Open issues**: 316 · **Commits**: 1448
+- **Releases**: 57 · **Merged PRs**: 295 · **Open PRs**: 188 · **Closed issues**: 380 · **Open issues**: 316 · **Commits**: 1448
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 6 | 0 | 0 | 2 |
-| last60d | 2026-10-02 | 0 | 2 | 15 | 1 | 3 | 2 |
-| 90d | 2026-09-02 | 2 | 4 | 25 | 1 | 6 | 9 |
-| last180d | 2026-06-04 | 2 | 9 | 41 | 1 | 11 | 15 |
-| 360d | 2025-12-06 | 2 | 16 | 60 | 3 | 21 | 17 |
-| last720d | 2024-12-11 | 6 | 41 | 87 | 13 | 48 | 75 |
+| 30d | 2026-11-02 | 0 | 1 | 7 | 0 | 0 | 2 |
+| last60d | 2026-10-03 | 0 | 2 | 15 | 1 | 3 | 2 |
+| 90d | 2026-09-03 | 2 | 4 | 26 | 1 | 6 | 9 |
+| last180d | 2026-06-05 | 2 | 9 | 42 | 1 | 11 | 15 |
+| 360d | 2025-12-07 | 2 | 16 | 61 | 3 | 21 | 17 |
+| last720d | 2024-12-12 | 6 | 41 | 88 | 13 | 48 | 75 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for migrate lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:14:05Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:48:14Z._
